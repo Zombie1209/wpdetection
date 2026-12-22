@@ -1,0 +1,7 @@
+# Detector app (detector_app.py) on a normal PC.
+# Install PyTorch FIRST with the CUDA build from https://pytorch.org/get-started/locally/
+# (for an RTX 2060 e.g.:  pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121 )
+ultralytics>=8.3.0
+opencv-python
+mss
+numpy

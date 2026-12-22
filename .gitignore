@@ -1,0 +1,45 @@
+.venv/
+.syslibs/
+.tv-src/
+.hf/
+raw/
+pool/
+data/
+runs/
+weights/*
+*.log
+__pycache__/
+*.pt
+!weights/best.pt
+CONTEXT.md
+
+# Generated dataset configuration and application bundles
+/data.yaml
+build/
+dist/
+*.spec
+*.py[cod]
+.pytest_cache/
+
+# Local workspace metadata
+.agents/
+.codex/
+.aws/
+.env
+.env.*
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Private evaluation data and additional training outputs
+data_v2/
+/data_v2.yaml
+stress_test/
+stress2/
+demo/
+*.pid
+*.pem
+*.key

@@ -1,0 +1,16 @@
+# Jetson (JetPack 5, Python 3.8). Install torch (NVIDIA wheel) and torchvision (built from source) first -- see README.
+# Then:  pip install "ultralytics<8.4" --no-deps   and   pip install -r requirements-jetson.txt
+matplotlib
+pyyaml
+requests
+scipy
+tqdm
+psutil
+py-cpuinfo
+pandas
+seaborn
+ultralytics-thop>=2.0.0
+huggingface_hub
+pillow
+polars
+mss
