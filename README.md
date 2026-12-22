@@ -23,6 +23,10 @@ python detector_app.py --weights weights/best.pt
 
 The menu supports webcams, screen capture, video files, stream URLs, and a screen streamed from another computer. Output can appear in a desktop window or a browser. See [APP.md](APP.md) for examples and Windows packaging.
 
+## Additional training rounds
+
+This branch preserves the v2/v3 hard-negative experiments. See [docs/experiments.md](docs/experiments.md) for checkpoints, comparison results, and reproduction inputs. The default `weights/best.pt` remains the original model.
+
 ## Evaluation
 
 Reported results on a held-out test split of **500 images**:

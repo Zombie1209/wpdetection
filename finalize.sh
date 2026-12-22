@@ -14,6 +14,7 @@ done
 mkdir -p weights results
 cp runs/weapon-yolo11/weights/best.pt weights/best.pt
 python3 tools/sanitize_checkpoint.py weights/best.pt
+python3 tools/sanitize_checkpoint.py weights/best.pt
 for file in results.csv results.png confusion_matrix.png confusion_matrix_normalized.png BoxPR_curve.png args.yaml; do
   if [[ -f "runs/weapon-yolo11/$file" ]]; then
     cp "runs/weapon-yolo11/$file" results/

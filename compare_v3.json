@@ -1,0 +1,246 @@
+{
+ "v1@960": {
+  "test": {
+   "R": 0.799,
+   "mAP50": 0.861,
+   "mAP50-95": 0.487,
+   "gunR": 0.732,
+   "knifeR": 0.865
+  },
+  "s1@0.35": {
+   "gun": "22/22",
+   "knife": "12/21",
+   "FA": "11/42"
+  },
+  "s1@0.5": {
+   "gun": "21/22",
+   "knife": "10/21",
+   "FA": "6/42"
+  },
+  "s2@0.35": {
+   "gun": "22/24",
+   "knife": "14/24",
+   "FA": "18/60"
+  },
+  "s2@0.5": {
+   "gun": "21/24",
+   "knife": "10/24",
+   "FA": "9/60"
+  },
+  "demo_flagged": {
+   "demo1@0.25": "62%",
+   "demo1@0.35": "49%",
+   "demo1@0.5": "35%",
+   "demo2@0.25": "41%",
+   "demo2@0.35": "33%",
+   "demo2@0.5": "21%",
+   "gun_handgun_range@0.25": "12%",
+   "gun_handgun_range@0.35": "5%",
+   "gun_handgun_range@0.5": "0%",
+   "gun_hunter_rifle@0.25": "46%",
+   "gun_hunter_rifle@0.35": "36%",
+   "gun_hunter_rifle@0.5": "27%",
+   "gun_pistol_qualification@0.25": "39%",
+   "gun_pistol_qualification@0.35": "33%",
+   "gun_pistol_qualification@0.5": "23%",
+   "gun_pistol_range@0.25": "44%",
+   "gun_pistol_range@0.35": "35%",
+   "gun_pistol_range@0.5": "26%",
+   "gun_service_pistol_tricks@0.25": "56%",
+   "gun_service_pistol_tricks@0.35": "51%",
+   "gun_service_pistol_tricks@0.5": "45%",
+   "knife_sharpening@0.25": "28%",
+   "knife_sharpening@0.35": "9%",
+   "knife_sharpening@0.5": "1%",
+   "none_drilling_mine@0.25": "16%",
+   "none_drilling_mine@0.35": "11%",
+   "none_drilling_mine@0.5": "2%",
+   "none_kettle@0.25": "100%",
+   "none_kettle@0.35": "98%",
+   "none_kettle@0.5": "85%"
+  }
+ },
+ "v2@960": {
+  "test": {
+   "R": 0.808,
+   "mAP50": 0.859,
+   "mAP50-95": 0.496,
+   "gunR": 0.789,
+   "knifeR": 0.827
+  },
+  "s1@0.35": {
+   "gun": "20/22",
+   "knife": "10/21",
+   "FA": "1/42"
+  },
+  "s1@0.5": {
+   "gun": "19/22",
+   "knife": "9/21",
+   "FA": "1/42"
+  },
+  "s2@0.35": {
+   "gun": "20/24",
+   "knife": "6/24",
+   "FA": "4/60"
+  },
+  "s2@0.5": {
+   "gun": "19/24",
+   "knife": "5/24",
+   "FA": "0/60"
+  },
+  "demo_flagged": {
+   "demo1@0.25": "64%",
+   "demo1@0.35": "54%",
+   "demo1@0.5": "37%",
+   "demo2@0.25": "35%",
+   "demo2@0.35": "26%",
+   "demo2@0.5": "18%",
+   "gun_handgun_range@0.25": "63%",
+   "gun_handgun_range@0.35": "53%",
+   "gun_handgun_range@0.5": "44%",
+   "gun_hunter_rifle@0.25": "65%",
+   "gun_hunter_rifle@0.35": "47%",
+   "gun_hunter_rifle@0.5": "29%",
+   "gun_pistol_qualification@0.25": "47%",
+   "gun_pistol_qualification@0.35": "39%",
+   "gun_pistol_qualification@0.5": "28%",
+   "gun_pistol_range@0.25": "36%",
+   "gun_pistol_range@0.35": "30%",
+   "gun_pistol_range@0.5": "24%",
+   "gun_service_pistol_tricks@0.25": "56%",
+   "gun_service_pistol_tricks@0.35": "51%",
+   "gun_service_pistol_tricks@0.5": "44%",
+   "knife_sharpening@0.25": "2%",
+   "knife_sharpening@0.35": "1%",
+   "knife_sharpening@0.5": "1%",
+   "none_drilling_mine@0.25": "38%",
+   "none_drilling_mine@0.35": "30%",
+   "none_drilling_mine@0.5": "16%",
+   "none_kettle@0.25": "26%",
+   "none_kettle@0.35": "17%",
+   "none_kettle@0.5": "13%"
+  }
+ },
+ "v3@960": {
+  "test": {
+   "R": 0.822,
+   "mAP50": 0.898,
+   "mAP50-95": 0.62,
+   "gunR": 0.768,
+   "knifeR": 0.876
+  },
+  "s1@0.35": {
+   "gun": "22/22",
+   "knife": "8/21",
+   "FA": "1/42"
+  },
+  "s1@0.5": {
+   "gun": "21/22",
+   "knife": "8/21",
+   "FA": "0/42"
+  },
+  "s2@0.35": {
+   "gun": "20/24",
+   "knife": "6/24",
+   "FA": "4/60"
+  },
+  "s2@0.5": {
+   "gun": "19/24",
+   "knife": "6/24",
+   "FA": "2/60"
+  },
+  "demo_flagged": {
+   "demo1@0.25": "54%",
+   "demo1@0.35": "44%",
+   "demo1@0.5": "27%",
+   "demo2@0.25": "24%",
+   "demo2@0.35": "18%",
+   "demo2@0.5": "12%",
+   "gun_handgun_range@0.25": "69%",
+   "gun_handgun_range@0.35": "53%",
+   "gun_handgun_range@0.5": "20%",
+   "gun_hunter_rifle@0.25": "52%",
+   "gun_hunter_rifle@0.35": "36%",
+   "gun_hunter_rifle@0.5": "21%",
+   "gun_pistol_qualification@0.25": "36%",
+   "gun_pistol_qualification@0.35": "25%",
+   "gun_pistol_qualification@0.5": "14%",
+   "gun_pistol_range@0.25": "39%",
+   "gun_pistol_range@0.35": "31%",
+   "gun_pistol_range@0.5": "18%",
+   "gun_service_pistol_tricks@0.25": "51%",
+   "gun_service_pistol_tricks@0.35": "48%",
+   "gun_service_pistol_tricks@0.5": "41%",
+   "knife_sharpening@0.25": "0%",
+   "knife_sharpening@0.35": "0%",
+   "knife_sharpening@0.5": "0%",
+   "none_drilling_mine@0.25": "9%",
+   "none_drilling_mine@0.35": "4%",
+   "none_drilling_mine@0.5": "0%",
+   "none_kettle@0.25": "8%",
+   "none_kettle@0.35": "1%",
+   "none_kettle@0.5": "0%"
+  }
+ },
+ "v3@640": {
+  "test": {
+   "R": 0.836,
+   "mAP50": 0.888,
+   "mAP50-95": 0.617,
+   "gunR": 0.753,
+   "knifeR": 0.919
+  },
+  "s1@0.35": {
+   "gun": "22/22",
+   "knife": "10/21",
+   "FA": "2/42"
+  },
+  "s1@0.5": {
+   "gun": "20/22",
+   "knife": "8/21",
+   "FA": "1/42"
+  },
+  "s2@0.35": {
+   "gun": "20/24",
+   "knife": "9/24",
+   "FA": "5/60"
+  },
+  "s2@0.5": {
+   "gun": "20/24",
+   "knife": "7/24",
+   "FA": "3/60"
+  },
+  "demo_flagged": {
+   "demo1@0.25": "34%",
+   "demo1@0.35": "23%",
+   "demo1@0.5": "15%",
+   "demo2@0.25": "28%",
+   "demo2@0.35": "20%",
+   "demo2@0.5": "10%",
+   "gun_handgun_range@0.25": "25%",
+   "gun_handgun_range@0.35": "16%",
+   "gun_handgun_range@0.5": "8%",
+   "gun_hunter_rifle@0.25": "46%",
+   "gun_hunter_rifle@0.35": "33%",
+   "gun_hunter_rifle@0.5": "19%",
+   "gun_pistol_qualification@0.25": "30%",
+   "gun_pistol_qualification@0.35": "24%",
+   "gun_pistol_qualification@0.5": "16%",
+   "gun_pistol_range@0.25": "35%",
+   "gun_pistol_range@0.35": "28%",
+   "gun_pistol_range@0.5": "16%",
+   "gun_service_pistol_tricks@0.25": "48%",
+   "gun_service_pistol_tricks@0.35": "46%",
+   "gun_service_pistol_tricks@0.5": "43%",
+   "knife_sharpening@0.25": "0%",
+   "knife_sharpening@0.35": "0%",
+   "knife_sharpening@0.5": "0%",
+   "none_drilling_mine@0.25": "8%",
+   "none_drilling_mine@0.35": "4%",
+   "none_drilling_mine@0.5": "1%",
+   "none_kettle@0.25": "4%",
+   "none_kettle@0.35": "0%",
+   "none_kettle@0.5": "0%"
+  }
+ }
+}

@@ -43,3 +43,16 @@ demo/
 *.pid
 *.pem
 *.key
+
+# Private evaluation data and additional training outputs
+data_v2/
+/data_v2.yaml
+stress_test/
+stress2/
+demo/
+*.pid
+*.pem
+*.key
+!weights/best_v1.pt
+!weights/best_v2.pt
+!weights/best_v3.pt

@@ -22,7 +22,7 @@ import cv2
 
 HERE = Path(sys.executable).parent if getattr(sys, "frozen", False) else Path(__file__).resolve().parent
 SYSTEM = platform.system()
-SHOW_W = 1280  # annotated frames are downscaled to this width for display/streaming
+SHOW_W = 960  # annotated frames are downscaled to this width for display/streaming
 NET_PORT = 5000
 WEB_PORT = 8080
 
@@ -181,7 +181,8 @@ class Web:
                 except (BrokenPipeError, ConnectionResetError, OSError):
                     pass
             else:
-                body = b"<html><body style='margin:0;background:#111'><img src='/stream' style='width:100%'></body></html>"
+                body = (b"<html><body style='margin:0;background:#111;display:flex;justify-content:center;align-items:center;height:100vh'>"
+                        b"<img src='/stream' style='max-width:70vw;max-height:92vh;object-fit:contain'></body></html>")
                 self.send_response(200)
                 self.send_header("Content-Type", "text/html")
                 self.end_headers()
@@ -222,6 +223,9 @@ def run(src, model, args, out):
         cv2.resizeWindow("weapon detector", 1000, 562)
         print("  Detection window opened (drag/resize it). Press q in it to stop.")
     last, n, t0, fps = -1, 0, time.time(), 0.0
+    rt = (not live) and getattr(args, "source_kind", None) == "file"   # real-time playback of video files
+    vfps = (src.get(cv2.CAP_PROP_FPS) or 30) if rt else 30
+    pos, t_play = 0, time.time()
     try:
         while True:
             if live:
@@ -230,8 +234,19 @@ def run(src, model, args, out):
                     continue
                 frame, last = src.frame, src.idx
             else:
+                if rt:  # keep wall-clock speed: skip frames when inference is slower than the video, wait when faster
+                    due = int((time.time() - t_play) * vfps)
+                    while pos < due - 1 and src.grab():
+                        pos += 1
+                    if pos > due + 1:
+                        time.sleep((pos - due) / vfps)
                 ok, frame = src.read()
+                pos += 1
                 if not ok:
+                    if getattr(args, "loop", False) and getattr(args, "source_kind", None) == "file" and n:
+                        src.set(cv2.CAP_PROP_POS_FRAMES, 0)  # replay the video until stopped
+                        pos, t_play = 0, time.time()
+                        continue
                     break
             res = model.predict(frame, imgsz=args.imgsz, conf=args.conf, verbose=False, half=args.half)[0]
             img = res.plot()
@@ -245,7 +260,7 @@ def run(src, model, args, out):
                 fps, t0 = 10 / (time.time() - t0), time.time()
             cv2.putText(img, f"{fps:.1f} FPS", (img.shape[1] - 120, img.shape[0] - 12), cv2.FONT_HERSHEY_SIMPLEX, 0.6, (0, 255, 0), 2)
             if srv:
-                Web.jpg = cv2.imencode(".jpg", img, [cv2.IMWRITE_JPEG_QUALITY, 80])[1].tobytes()
+                Web.jpg = cv2.imencode(".jpg", img, [cv2.IMWRITE_JPEG_QUALITY, 70])[1].tobytes()
             else:
                 cv2.imshow("weapon detector", img)
                 if cv2.waitKey(1) & 0xFF == ord("q"):
@@ -305,6 +320,7 @@ def menu(args, model):
             print("  otherwise the detector will capture its own window.")
         elif spec == "file":
             args.file = input("Path to video file: ").strip().strip('"')
+            args.source_kind = "file"
         default_out = "w" if can_show_window() and not os.environ.get("SSH_CONNECTION") else "b"
         print(f"  Show output in: w) window   b) browser page (works over SSH)   [default {default_out}]")
         o = input("Choose: ").strip().lower() or default_out
@@ -334,7 +350,9 @@ def main():
     ap.add_argument("--conf", type=float, default=0.35)
     ap.add_argument("--imgsz", type=int, default=640)
     ap.add_argument("--max-frames", type=int, default=0)
+    ap.add_argument("--loop", action="store_true", help="with --source file: replay the video until stopped")
     args = ap.parse_args()
+    args.source_kind = args.source
 
     from ultralytics import YOLO
     import torch
